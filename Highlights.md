@@ -1,4 +1,4 @@
-Welcome to the RestfulApiWithDotNetCore wiki!
+## Highlights
 
 Patch request have various versions like this:
 [
